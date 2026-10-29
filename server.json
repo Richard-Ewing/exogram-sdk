@@ -3,7 +3,7 @@
   "name": "io.github.Richard-Ewing/exogram",
   "title": "Exogram — Personal AI Agent & Workspace",
   "description": "Official MCP bridge to Exogram—the Personal AI Agent for your work, people, and life.",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "websiteUrl": "https://exogram.ai",
   "repository": {
     "url": "https://github.com/Richard-Ewing/exogram-sdk",
@@ -16,8 +16,8 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Bearer API key generated from https://exogram.ai/dashboard/api",
-          "isRequired": true,
+          "description": "Bearer API key from https://exogram.ai/dashboard/api (required for personal vault tools; omit for public tool discovery & safety checks)",
+          "isRequired": false,
           "isSecret": true
         }
       ]
