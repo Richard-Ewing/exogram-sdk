@@ -1,6 +1,6 @@
 # Exogram MCP Server — Automated Setup Guide (`llms-install.md`)
 
-Exogram (`mcp-server-exogram`) provides persistent, cross-session encrypted AI memory and a Layer-2 Knowledge Graph (`search_memory_vault`, `update_memory_vault`, `query_graph`, `get_neural_cluster`, `check_action_safety`, `record_decision`, `verify_audit_trail`).
+Exogram (`mcp-server-exogram`) is the official MCP bridge into **Exogram** (`https://exogram.ai`)—a Personal AI Agent and workspace that understands your work, people, and everyday life, coordinates specialist agents, builds interactive deliverables (`render_live_widget`), and executes tasks with your approval (`traverse_neural_graph`, `evaluate_instinct_action_gate`, `search_memory_vault`, `update_memory_vault`, `verify_audit_trail`).
 
 ## Option 1: Zero-Signup Local Mode (Recommended Default — Zero API Key Needed)
 

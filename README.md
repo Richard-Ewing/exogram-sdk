@@ -12,7 +12,9 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="MIT License" /></a>
 </p>
 
-**Exogram** is the Personal Neural Network (`Work · People · Life`), Encrypted Memory Vault, and Deterministic Action Governance Engine for AI agents.
+**Exogram** ([exogram.ai](https://exogram.ai)) is a **Personal AI Agent and workspace** that understands your whole story across your **work, people, and everyday life**—coordinating specialist agents, turning plain requests into finished interactive deliverables, and executing real tasks with your approval.
+
+This open-core repository provides the official Python/TypeScript SDKs and **MCP bridge** (`mcp-server-exogram`) so external AI tools (Claude, Cursor, Windsurf, VS Code, Google Antigravity) can connect directly into that same Exogram Personal Neural Network, interactive widget engine, and action-approval guardrails.
 
 This open-core repository ships the runnable client libraries, local SQLite WAL engine, FastMCP server, and A2UI Living Tile JSON schemas:
 - **`python/` (`exogram` v0.2.0)** — Python SDK with **Zero-Signup Local SQLite WAL Mode** (`~/.exogram/vault.db`) and Cloud API routing (`https://api.exogram.ai`).

@@ -6,7 +6,7 @@ startCommand:
       exogramBearerToken:
         type: string
         title: Exogram Bearer Token (Optional)
-        description: API token from https://exogram.ai/dashboard/api for cloud vault sync. Leave blank to run in 100% local SQLite WAL mode.
+        description: API token from https://exogram.ai/dashboard/api to connect into your cloud Exogram Personal AI Agent & workspace. Leave blank for zero-signup local SQLite mode.
       exogramApiUrl:
         type: string
         title: Exogram API URL
