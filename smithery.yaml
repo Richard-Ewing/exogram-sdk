@@ -1,0 +1,22 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      exogramBearerToken:
+        type: string
+        title: Exogram Bearer Token (Optional)
+        description: API token from https://exogram.ai/dashboard/api for cloud vault sync. Leave blank to run in 100% local SQLite WAL mode.
+      exogramApiUrl:
+        type: string
+        title: Exogram API URL
+        default: https://api.exogram.ai
+  commandFunction: |-
+    (config) => ({
+      command: 'mcp-server-exogram',
+      args: config.exogramBearerToken ? [] : ['--local'],
+      env: {
+        ...(config.exogramBearerToken ? { EXOGRAM_BEARER_TOKEN: config.exogramBearerToken } : {}),
+        EXOGRAM_API_URL: config.exogramApiUrl || 'https://api.exogram.ai'
+      }
+    })
