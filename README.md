@@ -10,6 +10,7 @@
   <a href="https://www.npmjs.com/package/@exogram/sdk"><img src="https://img.shields.io/npm/v/@exogram/sdk?color=4C2B4B&label=npm%20%40exogram%2Fsdk" alt="npm @exogram/sdk" /></a>
   <a href="https://glama.ai/mcp/servers/Richard-Ewing/exogram-sdk"><img src="https://glama.ai/mcp/servers/Richard-Ewing/exogram-sdk/badges/score.svg" alt="Glama MCP Server Score" /></a>
   <a href="https://mcpservers.org/servers/richard-ewing/exogram-sdk"><img src="https://mcpservers.org/badge.svg" alt="Listed on mcpservers.org" /></a>
+  <a href="https://tensorblock.co/mcp/servers/github-richard-ewing-exogram-sdk-bb4b5cf1"><img src="https://mcp-index.tensorblock.co/v1/servers/github-richard-ewing-exogram-sdk-bb4b5cf1/badge.svg" alt="Indexed on TensorBlock MCP Index" /></a>
   <a href="https://github.com/Richard-Ewing/exogram-protocol-rfc"><img src="https://img.shields.io/badge/Specification-Exogram%20Protocol%20RFC-AEBD9A" alt="Exogram Protocol RFC" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="MIT License" /></a>
 </p>
