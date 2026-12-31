@@ -18,6 +18,16 @@
 
 ---
 
+## What Exogram Looks Like In Real Use
+
+Before diving into the SDK and four-layer architecture below, here is what one plain-English turn looks like inside **[Exogram.ai](https://exogram.ai)** (combining personal context across work and life with interactive workspace cards):
+
+<p align="center">
+  <img src="./docs/assets/exogram-workspace-retina.png" alt="Live Exogram.ai conversational workspace turning one plain sentence into a finished weekend plan and interactive cost calculator" width="100%" />
+</p>
+
+---
+
 ## How Exogram's Four Layers Fit Together
 
 Exogram started with deterministic execution governance (`RFC-0001..0003` EAAP) and expanded in v9.0 (`RFC-0004`) to add a structured memory and reasoning layer. Rather than presenting memory, reasoning, and governance as unrelated features, Exogram composes them sequentially:
@@ -80,7 +90,7 @@ Both baselines (`Flat Token Cosine Top-K` and `Undirected Unsigned Graph BFS`) e
 
 ---
 
-## 30-Second Quickstart (Zero Signup, Runs Locally)
+## 30-Second Quickstart (Python & MCP Live on PyPI; TypeScript From Source)
 
 Everything below runs directly on your machine using a local SQLite WAL database (`~/.exogram/vault.db`) with **no account or API key required**. Set `EXOGRAM_API_KEY` whenever you want the same code to sync with Exogram Cloud (`https://api.exogram.ai`).
 
