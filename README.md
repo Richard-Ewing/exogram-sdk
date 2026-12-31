@@ -16,11 +16,9 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="MIT License" /></a>
 </p>
 
-**Exogram** ([exogram.ai](https://exogram.ai)) fixes a daily annoyance every heavy AI user runs into: switching between ChatGPT, Claude, Gemini, and coding tools forces you to re-explain your work, your people, and your active plans over and over, while dumping private notes into chats you do not control.
+**[Exogram.ai](https://exogram.ai)** is a complete conversational AI and multi-agent workspace built to replace paying $60 to $100+ a month across ChatGPT, Claude, Gemini, Perplexity, and Grok. In one chat, it routes 16 top AI models (including Gemini 4 Hydrogen and Neon), runs 3-stage parallel swarms, renders 30+ interactive Living Tiles and One-Shot Runbooks beside chat, remembers corrections permanently across Work, Social, and Home, and supports live screen sharing, voice, and a Mac/Windows Desktop Companion with `Approve Step` safety.
 
-Exogram gives you one encrypted personal memory and workspace across work, people, and home life (backed in production by Gemini 4 Hydrogen/Neon routing, a live desktop companion, editable workspace cards, and explicit approve/undo gates).
-
-This open-core repo ships the official Python and TypeScript SDKs plus the **FastMCP server** (`mcp-server-exogram`, with Streamable HTTP and Glama SSE discovery) so Claude Desktop, Cursor, Windsurf, VS Code, and Google Antigravity can plug into that same memory vault and action guardrails:
+This open-core repo is the **optional developer SDK and FastMCP bridge** (`mcp-server-exogram`, with Streamable HTTP and Glama SSE discovery) for people who also want Claude Desktop, Cursor, Windsurf, VS Code, or Google Antigravity connected directly to the same Exogram brain and action guardrails:
 - **`python/` (`exogram`):** Python SDK with zero-signup local SQLite WAL mode (`~/.exogram/vault.db`) and Exogram Cloud routing (`https://api.exogram.ai`).
 - **`typescript/` (`@exogram/sdk`):** TypeScript and Node.js SDK with CJS/ESM/DTS builds and zero-signup local mode.
 - **`mcp-server/` (`mcp-server-exogram`):** FastMCP server for Claude Desktop, Cursor, Google Antigravity, and OpenAI Agents.
