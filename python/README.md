@@ -4,7 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 
-Official Python SDK for **Exogram** — Personal Neural Network (`Work · People · Life`), Encrypted Memory Vault, and Deterministic `0.07ms` Instinct Action Governance.
+Official Python SDK for **Exogram** - Personal Neural Network (`Work · People · Life`), Encrypted Memory Vault, and Deterministic `0.07ms` Instinct Action Governance.
 
 Runs out-of-the-box in **Zero-Signup Local SQLite WAL Mode** (`~/.exogram/vault.db`) when no API key is set, or connects to **Exogram Cloud** (`https://exogram.ai` / `https://api.exogram.ai`) when `EXOGRAM_API_KEY` is provided.
 
@@ -56,4 +56,4 @@ if judgment.permitted:
 
 ## License
 
-MIT — see [LICENSE](LICENSE) for details.
+MIT - see [LICENSE](LICENSE) for details.

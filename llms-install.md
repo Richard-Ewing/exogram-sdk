@@ -1,8 +1,8 @@
-# Exogram MCP Server — Automated Setup Guide (`llms-install.md`)
+# Exogram MCP Server - Automated Setup Guide (`llms-install.md`)
 
-Exogram (`mcp-server-exogram`) is the official MCP bridge into **Exogram** (`https://exogram.ai`)—a Personal AI Agent and workspace that understands your work, people, and everyday life, coordinates specialist agents, builds interactive deliverables (`render_live_widget`), and executes tasks with your approval (`traverse_neural_graph`, `evaluate_instinct_action_gate`, `search_memory_vault`, `update_memory_vault`, `verify_audit_trail`).
+Exogram (`mcp-server-exogram`) is the official MCP bridge into **Exogram** (`https://exogram.ai`) - a Personal AI Agent and workspace that understands your work, people, and everyday life, coordinates specialist agents, builds interactive deliverables (`render_live_widget`), and executes tasks with your approval (`traverse_neural_graph`, `evaluate_instinct_action_gate`, `search_memory_vault`, `update_memory_vault`, `verify_audit_trail`).
 
-## Option 1: Zero-Signup Local Mode (Recommended Default — Zero API Key Needed)
+## Option 1: Zero-Signup Local Mode (Recommended Default - Zero API Key Needed)
 
 If the user does not yet have an Exogram cloud API key, configure `mcp-server-exogram` in **local SQLite WAL mode** (`~/.exogram/vault.db`). It works immediately offline with zero environment variables required.
 
@@ -39,7 +39,7 @@ Check whether `uvx` is installed (`uvx --version`).
 
 If the user provides an Exogram API key from `https://exogram.ai/dashboard/api`, configure either:
 
-### 2A. Hosted Streamable HTTP (`https://api.exogram.ai/mcp` — Zero Local Python Required)
+### 2A. Hosted Streamable HTTP (`https://api.exogram.ai/mcp` - Zero Local Python Required)
 ```json
 {
   "mcpServers": {

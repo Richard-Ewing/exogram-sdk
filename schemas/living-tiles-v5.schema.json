@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://exogram.ai/schemas/living-tiles-v5.schema.json",
   "title": "Exogram A2UI Composable Living Tiles Schema (Master Plan v5)",
-  "description": "JSON Schema specification for Exogram's Composable A2UI Living Tiles dispatched via Laya System 1 (<15ms deterministic fast-path) and Foundation Model System 2 synthesis with Provenance & Claim-Predicate Entailment validation.",
+  "description": "JSON Schema specification for Exogram's Composable A2UI Living Tiles dispatched via sub-15ms deterministic preflight and Gemini 4 synthesis with Provenance & Claim-Predicate Entailment validation.",
   "type": "object",
   "required": ["tile_type", "title", "data"],
   "properties": {

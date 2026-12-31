@@ -3,7 +3,7 @@
 [![npm](https://img.shields.io/npm/v/@exogram/sdk)](https://www.npmjs.com/package/@exogram/sdk)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-Official TypeScript & Node.js SDK for **Exogram** — Personal Neural Network (`Work · People · Life`), Encrypted Memory Vault, and Deterministic `0.07ms` Instinct Action Governance.
+Official TypeScript & Node.js SDK for **Exogram** - Personal Neural Network (`Work · People · Life`), Encrypted Memory Vault, and Deterministic `0.07ms` Instinct Action Governance.
 
 ## Installation
 
@@ -52,4 +52,4 @@ main();
 
 ## License
 
-MIT — see [LICENSE](LICENSE) for details.
+MIT - see [LICENSE](LICENSE) for details.

@@ -5,6 +5,7 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/Richard-Ewing/exogram-sdk/actions/workflows/ci.yml"><img src="https://github.com/Richard-Ewing/exogram-sdk/actions/workflows/ci.yml/badge.svg" alt="CI Status" /></a>
   <a href="https://pypi.org/project/exogram/"><img src="https://img.shields.io/pypi/v/exogram?color=4C2B4B&label=PyPI%20exogram" alt="PyPI exogram" /></a>
   <a href="https://pypi.org/project/mcp-server-exogram/"><img src="https://img.shields.io/pypi/v/mcp-server-exogram?color=4C2B4B&label=FastMCP%20Server" alt="PyPI mcp-server-exogram" /></a>
   <a href="https://www.npmjs.com/package/@exogram/sdk"><img src="https://img.shields.io/npm/v/@exogram/sdk?color=4C2B4B&label=npm%20%40exogram%2Fsdk" alt="npm @exogram/sdk" /></a>
@@ -160,7 +161,7 @@ if (judgment.permitted && judgment.executionToken) {
 └──────────────────────────────────────┬───────────────────────────────────────┘
                                        ▼
 ┌──────────────────────────────────────────────────────────────────────────────┐
-│ 1. Laya System 1 Deterministic Fast-Path (<15ms In-Memory Understanding)     │
+│ 1. Sub-15ms Deterministic Preflight (In-Memory Vault Understanding)           │
 │    Resolves vault subjects, intent, sphere routing (Work · People · Life),   │
 │    and search queries in <15ms over profileDigest + priorTurns.              │
 └──────────────────────────────────────┬───────────────────────────────────────┘

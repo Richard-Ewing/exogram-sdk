@@ -7,7 +7,7 @@ mcp-name: io.github.Richard-Ewing/exogram
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 
-Universal Model Context Protocol (MCP) server for **Exogram** — giving Claude Desktop, Cursor, Google Antigravity, and OpenAI Agents direct access to your Personal Neural Network (`Work · People · Life`), Encrypted Memory Vault, 12 A2UI Composable Living Tiles, and Deterministic `0.07ms` Instinct Action Governance.
+Universal Model Context Protocol (MCP) server for **Exogram** - giving Claude Desktop, Cursor, Google Antigravity, and OpenAI Agents direct access to your Personal Neural Network (`Work · People · Life`), Encrypted Memory Vault, 12 A2UI Composable Living Tiles, and Deterministic `0.07ms` Instinct Action Governance.
 
 Runs out-of-the-box in **Zero-Signup Local SQLite WAL Mode** (`~/.exogram/vault.db`) when no API key is set, or connects to **Exogram Cloud** (`https://exogram.ai/api/mcp`) when `EXOGRAM_API_KEY` is provided.
 
@@ -63,4 +63,4 @@ uvx mcp-server-exogram --local
 
 ## License
 
-MIT — see [LICENSE](LICENSE) for details.
+MIT - see [LICENSE](LICENSE) for details.
