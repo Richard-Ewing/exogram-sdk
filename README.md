@@ -173,6 +173,21 @@ npm install && npm test
 
 ---
 
+## Technical Evidence (Claim -> Source -> Test)
+
+Every claim in this repository maps directly to inspectable source code, automated tests, and the executed benchmark report:
+
+| Claim | Source File | Verification / Test |
+| :--- | :--- | :--- |
+| Zero-signup local SQLite WAL vault | [`python/src/exogram/local_vault.py`](./python/src/exogram/local_vault.py) | [`python/tests/test_client.py`](./python/tests/test_client.py) |
+| Python SDK local and cloud routing | [`python/src/exogram/client.py`](./python/src/exogram/client.py) | [`examples/quickstart_local_and_cloud.py`](./examples/quickstart_local_and_cloud.py) |
+| TypeScript and Node.js SDK | [`typescript/src/index.ts`](./typescript/src/index.ts) | [`typescript/test/sdk.test.mjs`](./typescript/test/sdk.test.mjs) |
+| MCP server (`Claude`, `Cursor`, `Antigravity`) | [`mcp-server/src/mcp_server_exogram/server.py`](./mcp-server/src/mcp_server_exogram/server.py) | [`mcp-server/tests/test_server.py`](./mcp-server/tests/test_server.py) |
+| 75-check memory, override, and outbound veto | [`benchmarks/run_v9_benchmark.mjs`](./benchmarks/run_v9_benchmark.mjs) | [`benchmarks/BENCHMARK_REPORT_V9.md`](./benchmarks/BENCHMARK_REPORT_V9.md) (50/50 + 25/25) |
+| Workspace card JSON schema | [`schemas/living-tiles-v5.schema.json`](./schemas/living-tiles-v5.schema.json) | [`.github/workflows/ci.yml`](./.github/workflows/ci.yml) |
+
+---
+
 ## Scope & Limitations (Open-Source Repo vs. Hosted App)
 
 To keep claims clear and verifiable:
