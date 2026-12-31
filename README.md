@@ -15,15 +15,15 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="MIT License" /></a>
 </p>
 
-**Exogram** ([exogram.ai](https://exogram.ai)) is a **Personal AI Agent and workspace** that understands your whole story across your **work, people, and everyday life**—coordinating specialist agents, turning plain requests into finished interactive deliverables, and executing real tasks with your approval.
+**Exogram** ([exogram.ai](https://exogram.ai)) fixes a daily annoyance every heavy AI user runs into: switching between ChatGPT, Claude, Gemini, and coding tools forces you to re-explain your work, your people, and your active plans over and over, while dumping private notes into chats you do not control.
 
-This open-core repository provides the official Python/TypeScript SDKs and **MCP bridge** (`mcp-server-exogram`) so external AI tools (Claude, Cursor, Windsurf, VS Code, Google Antigravity) can connect directly into that same Exogram Personal Neural Network, interactive widget engine, and action-approval guardrails.
+Exogram gives you one encrypted personal memory and workspace across work, people, and home life (backed in production by Gemini 4 Hydrogen/Neon routing, a live desktop companion, editable workspace cards, and explicit approve/undo gates).
 
-This open-core repository ships the runnable client libraries, local SQLite WAL engine, FastMCP server, and A2UI Living Tile JSON schemas:
-- **`python/` (`exogram` v0.2.0)** — Python SDK with **Zero-Signup Local SQLite WAL Mode** (`~/.exogram/vault.db`) and Cloud API routing (`https://api.exogram.ai`).
-- **`typescript/` (`@exogram/sdk` v0.2.0)** — TypeScript & Node.js SDK with CJS/ESM/DTS builds and zero-signup local mode.
-- **`mcp-server/` (`mcp-server-exogram` v0.2.0)** — FastMCP Server for Claude Desktop, Cursor, Google Antigravity, and OpenAI Agents.
-- **`schemas/living-tiles-v5.schema.json`** — Canonical JSON Schema for all Composable A2UI Living Tiles and the 6 First-Party Kernels.
+This open-core repo ships the official Python and TypeScript SDKs plus the **FastMCP server** (`mcp-server-exogram`, with Streamable HTTP and Glama SSE discovery) so Claude Desktop, Cursor, Windsurf, VS Code, and Google Antigravity can plug into that same memory vault and action guardrails:
+- **`python/` (`exogram`):** Python SDK with zero-signup local SQLite WAL mode (`~/.exogram/vault.db`) and Exogram Cloud routing (`https://api.exogram.ai`).
+- **`typescript/` (`@exogram/sdk`):** TypeScript and Node.js SDK with CJS/ESM/DTS builds and zero-signup local mode.
+- **`mcp-server/` (`mcp-server-exogram`):** FastMCP server for Claude Desktop, Cursor, Google Antigravity, and OpenAI Agents.
+- **`schemas/living-tiles-v5.schema.json`:** JSON Schema for editable workspace cards and kernel contracts.
 
 ---
 
