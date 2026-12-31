@@ -26,6 +26,8 @@ jobs:
           node-version: ${{ matrix.node-version }}
       - name: Run TypeScript SDK unit tests
         run: npm test
+      - name: Run Biological Causal Cortex v9.0 5-Axis Benchmark
+        run: node ../benchmarks/run_v9_benchmark.mjs
 
   python:
     name: Python SDK (Python ${{ matrix.python-version }})
@@ -45,3 +47,5 @@ jobs:
         run: pip install -e . pytest pytest-asyncio
       - name: Run Python SDK unit tests
         run: pytest -q
+      - name: Run Biological Brain v9.0 Local Demo
+        run: python ../examples/biological_brain_v9_demo.py

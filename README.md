@@ -12,13 +12,42 @@
   <a href="https://glama.ai/mcp/servers/Richard-Ewing/exogram-sdk"><img src="https://glama.ai/mcp/servers/Richard-Ewing/exogram-sdk/badges/score.svg" alt="Glama MCP Server Score" /></a>
   <a href="https://mcpservers.org/servers/richard-ewing/exogram-sdk"><img src="https://mcpservers.org/badge.svg" alt="Listed on mcpservers.org" /></a>
   <a href="https://tensorblock.co/mcp/servers/github-richard-ewing-exogram-sdk-bb4b5cf1"><img src="https://mcp-index.tensorblock.co/v1/servers/github-richard-ewing-exogram-sdk-bb4b5cf1/badge.svg" alt="Indexed on TensorBlock MCP Index" /></a>
-  <a href="https://github.com/Richard-Ewing/exogram-protocol-rfc"><img src="https://img.shields.io/badge/Specification-Exogram%20Protocol%20RFC-AEBD9A" alt="Exogram Protocol RFC" /></a>
+  <a href="https://github.com/Richard-Ewing/exogram-protocol-rfc/blob/main/rfcs/0004-biological-causal-neural-cortex-v9.md"><img src="https://img.shields.io/badge/RFC_0004-Biological_Cortex_v9.0-AEBD9A" alt="Exogram Protocol RFC-0004" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="MIT License" /></a>
 </p>
 
-**[Exogram.ai](https://exogram.ai)** is a complete conversational AI and multi-agent workspace built to replace paying $60 to $100+ a month across ChatGPT, Claude, Gemini, Perplexity, and Grok. In one chat, it routes 16 top AI models (including Gemini 4 Hydrogen and Neon), runs 3-stage parallel swarms, renders 30+ interactive Living Tiles and One-Shot Runbooks beside chat, remembers corrections permanently across Work, Social, and Home, and supports live screen sharing, voice, and a Mac/Windows Desktop Companion with `Approve Step` safety.
+**[Exogram.ai](https://exogram.ai)** (**$0 Free Forever / $19/mo Pro**) is a complete 16-model conversational AI and multi-agent workspace built to replace paying $60 to $100+ a month across ChatGPT, Claude, Gemini, Perplexity, and Grok. Powered by **Biological Causal Neural Cortex v9.0 (`RFC-0004`, `< 1 ms` V8 edge)**, it pairs RAG + Knowledge Graph + Neural Network memory with 3-stage parallel swarms, 30+ interactive Living Tiles, live screen/voice, and a Mac/Windows Desktop Companion with `Approve Step` safety.
+
+<p align="center">
+  <img src="docs/assets/exogram-biological-brain-vs-llm.svg" alt="Static Frozen LLMs vs Exogram Biological Causal Cortex v9.0" width="100%" />
+</p>
+
+---
+
+## Run the Biological Brain v9.0 Proof Locally (`< 50 ms`, Zero API Keys)
+
+Verify Exogram's **7 biological microcircuits** (`RFC-0004`) directly on your machine with zero external API keys or signups:
+
+```bash
+# 1. Run the 50-scenario 5-Axis Benchmark (0 dependencies, < 50 ms on Node 20+)
+node benchmarks/run_v9_benchmark.mjs
+
+# 2. Run the zero-signup Local SQLite WAL + Outbound Theory-of-Mind Secret Veto demo
+python examples/biological_brain_v9_demo.py
+```
+
+| Benchmark Axis (10 Scenarios Each) | Flat Vector RAG | Assoc GraphRAG | **Exogram v9.0** | Median V8 CPU |
+| :--- | :--- | :--- | :--- | :--- |
+| **Multi-Hop Causal Constraint Recall** | 30% | 50% | **100%** | 0.727 ms |
+| **GABA `-1` Toggle Supersession (`A -> B -> A`)** | 20% | 40% | **100% (0% zombie leaks)** | 0.058 ms |
+| **Pearl `do(X)` Counterfactual & Time-Cell Replay** | 0% | 20% | **100%** | 0.154 ms |
+| **Basal Ganglia Outbound Theory-of-Mind Veto** | 0% | 75% | **100% (0% secret leaks)** | 0.599 ms |
+| **Prospective `triggers_when` + 3-Factor STDP Credit** | 0% | 10% | **100%** | 0.161 ms |
+
+Read the full normative specification in **[RFC-0004: Biological Causal Neural Cortex v9.0](https://github.com/Richard-Ewing/exogram-protocol-rfc/blob/main/rfcs/0004-biological-causal-neural-cortex-v9.md)**.
 
 This open-core repo is the **optional developer SDK and FastMCP bridge** (`mcp-server-exogram`, with Streamable HTTP and Glama SSE discovery) for people who also want Claude Desktop, Cursor, Windsurf, VS Code, or Google Antigravity connected directly to the same Exogram brain and action guardrails:
+- **`benchmarks/`:** Zero-dependency 50-scenario Biological Brain v9.0 benchmark (`run_v9_benchmark.mjs`).
 - **`python/` (`exogram`):** Python SDK with zero-signup local SQLite WAL mode (`~/.exogram/vault.db`) and Exogram Cloud routing (`https://api.exogram.ai`).
 - **`typescript/` (`@exogram/sdk`):** TypeScript and Node.js SDK with CJS/ESM/DTS builds and zero-signup local mode.
 - **`mcp-server/` (`mcp-server-exogram`):** FastMCP server for Claude Desktop, Cursor, Google Antigravity, and OpenAI Agents.
@@ -222,27 +251,32 @@ Exogram dispatches structured inline Living Tiles validated for epistemic proven
 
 ```text
 exogram-sdk/
+├── benchmarks/              # Zero-dependency 50-scenario Biological Cortex v9.0 benchmark
 ├── python/                  # Official Python SDK (pip install exogram)
 ├── typescript/              # Official TypeScript SDK (npm install @exogram/sdk)
 ├── mcp-server/              # FastMCP Server (uvx mcp-server-exogram)
 ├── schemas/                 # JSON Schemas (living-tiles-v5.schema.json)
-├── examples/                # Runnable Local & Cloud Quickstart scripts
-└── docs/assets/             # Plum Mineral UI previews & architecture diagrams
+├── examples/                # Runnable Local, Cloud & Biological Brain v9.0 demos
+└── docs/assets/             # Plum Mineral UI previews & Biological Brain architecture SVG
 ```
 
-### Run the Test Suites Locally
+### Run the Benchmark & Test Suites Locally
 
 ```bash
-# 1. Run the 60-second quickstart script
+# 1. Run the 50-scenario Biological Causal Cortex v9.0 benchmark (< 50 ms)
+node benchmarks/run_v9_benchmark.mjs
+
+# 2. Run the zero-signup Biological Brain v9.0 & Quickstart demos
+python examples/biological_brain_v9_demo.py
 python examples/quickstart_local_and_cloud.py
 
-# 2. Run Python SDK unit tests
+# 3. Run Python SDK unit tests
 pytest python/tests/
 
-# 3. Run FastMCP Server unit tests
+# 4. Run FastMCP Server unit tests
 pytest mcp-server/tests/
 
-# 4. Run TypeScript SDK unit tests
+# 5. Run TypeScript SDK unit tests
 cd typescript && npm test
 ```
 
