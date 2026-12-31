@@ -203,19 +203,19 @@ Every turn is orchestrated by six specialized first-party kernels and audited by
 ### Composable A2UI Living Tiles (`schemas/living-tiles-v5.schema.json`)
 
 Exogram dispatches structured inline Living Tiles validated for epistemic provenance:
-- `action_draft` — Governed outbound drafts (email, message, calendar, PR) with approval controls.
-- `checklist` — Interactive execution checklists anchored to vault goals.
-- `decision_matrix` — Multi-criteria weighted scoring tables.
-- `curated_places` — Grounded venue & location cards with verified ratings.
-- `comparison_table` — Side-by-side technical or product breakdowns.
-- `retail_deals_tile` — Verified merchant pricing and availability cards.
-- `media_watch_tile` — Film, series, book, and podcast recommendations with streaming provenance.
-- `occasion_countdown_tile` — Recurring event (`RRULE:FREQ=YEARLY`) countdowns and preparation steps.
-- `memory_undo_tile` — Transparent memory consolidation card with one-click `/api/memory/undo`.
-- `agent_hud_tile` — Real-time telemetry of the 6 First-Party Kernels (`Complete · Cited` vs `Standby`).
-- `branded_diagram_tile` — Publication-grade Plum Mineral (`#FAF7F2`, `#201B20`, `#4C2B4B`, `#AEBD9A`) SVG diagrams.
-- `hyperframes_video_tile` — Frame-accurate deterministic HTML/CSS/SVG motion briefings (`window.__renderFrame`).
-- `instinct_computer_tile` — Stateful browser/errand operator HUD with `Approve Step` and `Take Over` controls.
+- `action_draft` - Governed outbound drafts (email, message, calendar, PR) with approval controls.
+- `checklist` - Interactive execution checklists anchored to vault goals.
+- `decision_matrix` - Multi-criteria weighted scoring tables.
+- `curated_places` - Grounded venue & location cards with verified ratings.
+- `comparison_table` - Side-by-side technical or product breakdowns.
+- `retail_deals_tile` - Verified merchant pricing and availability cards.
+- `media_watch_tile` - Film, series, book, and podcast recommendations with streaming provenance.
+- `occasion_countdown_tile` - Recurring event (`RRULE:FREQ=YEARLY`) countdowns and preparation steps.
+- `memory_undo_tile` - Transparent memory consolidation card with one-click `/api/memory/undo`.
+- `agent_hud_tile` - Real-time telemetry of the 6 First-Party Kernels (`Complete · Cited` vs `Standby`).
+- `branded_diagram_tile` - Publication-grade Plum Mineral (`#FAF7F2`, `#201B20`, `#4C2B4B`, `#AEBD9A`) SVG diagrams.
+- `hyperframes_video_tile` - Frame-accurate deterministic HTML/CSS/SVG motion briefings (`window.__renderFrame`).
+- `instinct_computer_tile` - Stateful browser/errand operator HUD with `Approve Step` and `Take Over` controls.
 
 ---
 
@@ -249,4 +249,4 @@ cd typescript && npm test
 
 ## License
 
-MIT — see [LICENSE](LICENSE) for details.
+MIT - see [LICENSE](LICENSE) for details.
