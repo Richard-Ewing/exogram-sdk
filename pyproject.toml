@@ -1,7 +1,7 @@
 [project]
 name = "exogram"
 version = "0.2.0"
-description = "Official Python Client SDK for Exogram — Personal Neural Network, Encrypted Memory Vault & Instinct Action Governance"
+description = "Official Python Client SDK for Exogram: 16-Model Conversational AI Workspace, Permanent Memory Vault & Action Governance"
 readme = "README.md"
 requires-python = ">=3.10"
 authors = [{ name = "Richard Ewing", email = "engineering@exogram.ai" }]

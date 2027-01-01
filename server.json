@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.Richard-Ewing/exogram",
-  "title": "Exogram — Personal AI Agent & Workspace",
-  "description": "Official MCP bridge to Exogram—the Personal AI Agent for your work, people, and life.",
-  "version": "0.2.3",
+  "title": "Exogram: Conversational AI & Permanent Memory",
+  "description": "Connect Claude, Cursor, or ChatGPT to Exogram: conversational AI with permanent shared memory.",
+  "version": "0.2.4",
   "websiteUrl": "https://exogram.ai",
   "repository": {
     "url": "https://github.com/Richard-Ewing/exogram-sdk",
